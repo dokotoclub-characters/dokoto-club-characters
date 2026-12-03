@@ -771,7 +771,8 @@ body {
 }
 /* PC用：公式キャラクター見出し */
 @media (min-width: 601px) {
-  .official-title-image {
+  .official-title-image
+   {
     width: 60% !important;
     max-width: 600px !important;
     margin: 20px auto !important;
@@ -914,7 +915,24 @@ body {
   height: auto !important;
   margin: 0 auto !important;
 }
+/* PC・スマホ共通：タイトル画像の表示幅を統一 */
+.official-title-image,
+.girls-title-image {
+  display: block;
+  width: 90% !important;
+  max-width: 620px !important;
+  margin: 10px auto !important;
+  overflow: visible !important;
+}
 
+.official-title-image img,
+.girls-title-image img {
+  display: block;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 auto !important;
+}
 
 
 
