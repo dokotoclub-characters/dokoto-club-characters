@@ -869,3 +869,19 @@ body {
   height: auto;
   margin: 0 auto;
 }
+/* 公式キャラクタータイトル画像の見切れ修正 */
+#official .official-title-image {
+  display: block !important;
+  width: 90% !important;
+  max-width: 620px !important;
+  margin: 10px auto !important;
+  overflow: hidden !important;
+}
+
+#official .official-title-image img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 auto !important;
+}
