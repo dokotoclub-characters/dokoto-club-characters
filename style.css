@@ -905,3 +905,19 @@ body {
     bottom: 10px;
   }
 }
+
+/* =========================================
+   PC用：ミントグリーン背景
+   スマホの背景は変更しない
+========================================= */
+
+@media screen and (min-width: 601px) {
+  body {
+    background:
+      #eef3f7
+      url("images/bg-pc.png")
+      center top / cover
+      no-repeat fixed;
+  }
+}
+
