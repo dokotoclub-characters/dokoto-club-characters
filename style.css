@@ -747,23 +747,6 @@ body {
   height: auto;
   margin: 0;
 }
-/* 公式キャラクター見出し画像 */
-.official-title-image {
-  width: 100%;
-  max-width: 520px;
-  margin: 5px auto 5px;
-  text-align: center;
-  overflow: hidden;
-}
-
-.official-title-image img {
-  display: block;
-  width: 100% !important;
-  max-width: 100% !important;
-  height: auto !important;
-  margin: 0 auto;
-  box-sizing: border-box;
-}
 @media (max-width: 600px) {
   .official-title-image {
     margin: 0 auto 5px;
@@ -867,13 +850,13 @@ body {
     box-sizing: border-box;
   }
 }
-
-/* 公式・ガールズのタイトル画像サイズを統一 */
+/* 公式・ガールズのタイトル画像サイズ統一 */
 .official-title-image,
 .girls-title-image {
-  width: 90% !important;
-  max-width: 620px !important;
-  margin: 10px auto !important;
+  display: block;
+  width: 90%;
+  max-width: 620px;
+  margin: 10px auto;
   text-align: center;
   overflow: visible;
 }
@@ -881,8 +864,8 @@ body {
 .official-title-image img,
 .girls-title-image img {
   display: block;
-  width: 100% !important;
-  max-width: 100% !important;
-  height: auto !important;
-  margin: 0 auto !important;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
 }
