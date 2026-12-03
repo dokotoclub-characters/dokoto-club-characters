@@ -902,6 +902,6 @@ body {
 /* スマホ表示のみ位置を調整 */
 @media screen and (max-width: 600px) {
   .back-to-top {
-    bottom: 15px;
+    bottom: 10px;
   }
 }
