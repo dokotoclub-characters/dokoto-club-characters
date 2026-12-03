@@ -898,3 +898,10 @@ body {
 
   box-shadow: 0 2px 6px rgba(0,0,0,0.15);
 }
+
+/* スマホ表示のみ位置を調整 */
+@media screen and (max-width: 600px) {
+  .back-to-top {
+    bottom: 15px;
+  }
+}
