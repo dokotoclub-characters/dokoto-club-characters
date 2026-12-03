@@ -896,7 +896,24 @@ body {
   }
 }
 
+/* 公式・ガールズのタイトル画像サイズを統一 */
+.official-title-image,
+.girls-title-image {
+  width: 90% !important;
+  max-width: 620px !important;
+  margin: 10px auto !important;
+  text-align: center;
+  overflow: visible;
+}
 
+.official-title-image img,
+.girls-title-image img {
+  display: block;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 auto !important;
+}
 
 
 
