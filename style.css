@@ -887,3 +887,30 @@ body {
   height: auto !important;
   margin: 0 auto !important;
 }
+
+/* ページトップへ戻るボタン */
+.back-to-top {
+  position: fixed;
+  right: 18px;
+  bottom: 100px;
+  z-index: 9999;
+
+  width: 56px;
+  height: 56px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #F5B900;
+  color: #fff;
+
+  border-radius: 50%;
+  text-decoration: none;
+
+  font-size: 38px;
+  font-weight: bold;
+  line-height: 1;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
