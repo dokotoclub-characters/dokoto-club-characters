@@ -906,36 +906,3 @@ body {
   }
 }
 
-/* =========================================
-   PC専用：タイトルと背景を自然につなぐ
-   スマホ表示には影響させない
-========================================= */
-
-@media screen and (min-width: 601px) {
-
-  body {
-    background:
-      url("images/bg-pc.png")
-      center top / cover
-      no-repeat fixed;
-  }
-
-  /* ヘッダーに合成画像を背景として設定 */
-  .header {
-    height: 200px !important;
-    min-height: 200px !important;
-    padding: 0 !important;
-    background-color: transparent !important;
-    background-image: url("images/character-header-mint-blended.png");
-    background-position: center top;
-    background-size: 100% auto;
-    background-repeat: no-repeat;
-  }
-
-  /* 元のタイトル画像はPCでは重ねて表示しない */
-  .header .logo-area {
-    display: none !important;
-  }
-
-}
-
