@@ -947,3 +947,31 @@ body {
     box-sizing: border-box;
   }
 }
+
+
+/* =========================================
+   淡い空色の背景
+   ページと背景の境目を目立たせない
+========================================= */
+body {
+  background-color: #eaf6fc;
+  background-image: url("images/bg-sky.webp");
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* 中央ページを透明にして、空の背景となじませる */
+.page {
+  background: transparent;
+}
+
+/* スマートフォンでは背景を自然にスクロールさせる */
+@media screen and (max-width: 767px) {
+  body {
+    background-attachment: scroll;
+    background-size: auto 100vh;
+    background-repeat: repeat-y;
+  }
+}
