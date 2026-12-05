@@ -619,11 +619,10 @@ body {
         font-size: 12px;
 
     }
-
 .character-detail {
-  padding: 6px 0;
-  margin-top: 5px;
-  border-top: 4px solid #e9f8ff;
+  padding: 0;
+  margin-top: 0;
+  border-top: none;
 }
    
     .character-detail-inner {
