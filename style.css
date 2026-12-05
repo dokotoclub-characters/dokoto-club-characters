@@ -906,18 +906,32 @@ body {
   }
 }
 
+
 /* =========================================
-   PC用：ミントグリーン背景
-   スマホの背景は変更しない
+   PC用：タイトルと背景を一体化
+   スマホ表示は変更しない
 ========================================= */
 
 @media screen and (min-width: 601px) {
+
   body {
     background:
-      #eef3f7
-      url("images/bg-pc.png")
+      url("images/header-pc-combined.png")
       center top / cover
       no-repeat fixed;
   }
+
+  /* 中央ページの白い背景を透明にする */
+  .page {
+    background: transparent;
+  }
+
+  /* 合成画像にタイトルが含まれるため、
+     元のヘッダー画像はPCでは非表示 */
+  .header {
+    display: none !important;
+  }
+
 }
+
 
