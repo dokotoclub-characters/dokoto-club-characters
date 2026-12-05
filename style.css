@@ -369,9 +369,9 @@ body {
 ========================================= */
 
 .character-detail {
-  padding: 3px 3px 5px;
-  margin-top: 5px;
-  border-top: 4px solid #e9f8ff;
+    padding: 0;
+    margin-top: 0;
+    border-top: 4px solid #e9f8ff;
 }
 .character-detail-inner {
   background: #fff;
