@@ -975,32 +975,3 @@ body {
     background-repeat: repeat-y;
   }
 }
-
-
-/* =========================================
-   白い帯を空色背景になじませる
-   キャラクターカード自体のデザインは維持
-========================================= */
-.tabs,
-.character-page,
-.official-title-image,
-.girls-title-image,
-.character-detail {
-  background-color: transparent;
-}
-
-/* タブの白い帯をなくす */
-.tabs {
-  background: transparent;
-}
-
-/* 紹介エリアの白い外枠・帯をなくす */
-.character-detail {
-  border-top-color: transparent;
-}
-
-/* 見出し画像の外側だけ透明にする */
-.official-title-image,
-.girls-title-image {
-  background: transparent;
-}
