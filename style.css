@@ -907,38 +907,43 @@ body {
 }
 
 /* =========================================
-   PC表示の幅を調整
-   スマートフォン用の設定は変更しない
+   PC表示 最終調整
+   ページ幅を紹介画像・タブに合わせて中央配置
+   スマートフォン表示は変更しない
 ========================================= */
 @media screen and (min-width: 768px) {
   .page {
     width: 100%;
-    max-width: 1100px;
+    max-width: 720px;
     margin: 0 auto;
   }
 
-  /* 公式キャラクター紹介画像を画面内に表示 */
   #official .character-detail {
-    width: calc(100vw - 40px);
-    max-width: 1100px;
-    margin-left: calc((1100px - 100vw) / 2 + 20px);
-    margin-right: 0;
-    box-sizing: border-box;
-  }
-
-  #official .character-detail .character-detail-inner,
-  #official .character-detail .detail-image-placeholder {
     width: 100%;
     max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
     box-sizing: border-box;
   }
 
+  #official .character-detail .character-detail-inner {
+    width: 100%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
+
+  #official .character-detail .detail-image-placeholder,
   #official .character-detail .detail-image-placeholder img {
     display: block;
     width: 100%;
     max-width: 100%;
     height: auto;
-    object-fit: contain;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
   }
 }
-
