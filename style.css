@@ -371,6 +371,7 @@ body {
 .character-detail {
     padding: 0;
     margin-top: 0;
+    margin-bottom: 35px;
     border-top: 12px solid #e6f5fc;
 }
 .character-detail-inner {
