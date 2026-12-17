@@ -620,8 +620,8 @@ body {
 
     .character-detail {
         padding: 0;
-        margin-top: 0;
-        margin-bottom: 2px;
+        margin-top: 1px;
+        margin-bottom: 1px;
         border-top: none;
     }
     .character-detail-inner {
