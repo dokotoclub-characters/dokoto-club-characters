@@ -974,3 +974,9 @@ body {
     background-repeat: no-repeat;
   }
 }
+/* スマホ：公式キャラクター一覧の背景色を統一 */
+@media screen and (max-width: 767px) {
+  #official .character-grid {
+    background-color: #eaf6fc;
+  }
+}
