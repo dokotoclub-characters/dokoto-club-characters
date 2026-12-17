@@ -778,6 +778,7 @@ body {
   grid-template-columns: repeat(2, 1fr) !important;
 }
 
+
 /* キャラクター紹介画像：全キャラクター共通 */
 .character-detail .character-detail-inner {
   width: 100%;
@@ -970,6 +971,6 @@ body {
   body {
     background-attachment: scroll;
     background-size: auto 100vh;
-    background-repeat: repeat-y;
+    background-repeat: no-repeat;
   }
 }
