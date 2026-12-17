@@ -372,7 +372,7 @@ body {
     padding: 0;
     margin-top: 0;
     margin-bottom: 35px;
-    border-top: 12px solid #e6f5fc;
+    border-top: none;
 }
 .character-detail-inner {
   background: #fff;
@@ -619,11 +619,11 @@ body {
 
         font-size: 12px;
 
-    }
 .character-detail {
     padding: 0;
-    margin-top: 1px;
-    border-top: 4px solid #e9f8ff;
+    margin-top: 3px;
+    margin-bottom: 3px;
+    border-top: none;
 }
    
     .character-detail-inner {
