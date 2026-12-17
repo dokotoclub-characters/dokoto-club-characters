@@ -32,7 +32,7 @@ body {
 
 .page {
     width: 100%;
-    max-width: 720px;
+    max-width: 900px;
 
     margin: 0 auto;
 
@@ -912,7 +912,7 @@ body {
 @media screen and (min-width: 768px) {
   .page {
     width: 100%;
-    max-width: 720px;
+    max-width: 900px;
     margin: 0 auto;
   }
 
@@ -972,4 +972,10 @@ body {
     background-size: auto 100vh;
     background-repeat: repeat-y;
   }
+}
+@media screen and (max-width: 767px) {
+    .page {
+        width: 100%;
+        max-width: 100%;
+    }
 }
