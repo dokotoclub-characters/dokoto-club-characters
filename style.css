@@ -614,18 +614,16 @@ body {
 
     }
 
-
-    .character-placeholder strong {
-
+  .character-placeholder strong {
         font-size: 12px;
+    }
 
-.character-detail {
-    padding: 0;
-    margin-top: 0;
-    margin-bottom: 2px;
-    border-top: none;
-}
-   
+    .character-detail {
+        padding: 0;
+        margin-top: 0;
+        margin-bottom: 2px;
+        border-top: none;
+    }
     .character-detail-inner {
 
         padding: 2px;
